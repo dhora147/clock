@@ -7,7 +7,7 @@ var ctime=document.querySelector( '#ctime')
         var hr,min,sec,status
 
         hr= dateobj.getHours()
-        status = hr<=12 ? "AM" : "PM"
+        status = hr>12 ? "PM" : "AM"
         hr = hr>12?hr%12:hr
         hr = hr<10 ? `0${hr}` : hr
 
